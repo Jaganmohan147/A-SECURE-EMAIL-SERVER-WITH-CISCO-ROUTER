@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A SECURE EMAIL SERVER WITH CISCO ROUTER</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+/* General Styling */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: url('https://t3.ftcdn.net/jpg/16/08/76/94/360_F_1608769435_jwkLE8UgbsGgGPQHbM2wUSkPPpFIKqSa.jpg') no-repeat center center fixed;
+  background-size: cover;
+  color: black; /* Black text */
+  scroll-behavior: smooth;
+  /* White border effect */
+  text-shadow:
+    -1px -1px 0 white,
+     1px -1px 0 white,
+    -1px  1px 0 white,
+     1px  1px 0 white;
+}
+
+/* Sidebar Styling */
+.sidebar {
+  height: 100%;
+  width: 230px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(0, 0, 0, 0.7); /* semi-transparent for readability */
+  padding-top: 25px;
+  box-shadow: 3px 0 8px rgba(0,0,0,0.5);
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-weight: 700;
+  font-size: 1.4em;
+}
+
+.sidebar a {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.sidebar a:hover {
+  background: rgba(255, 255, 255, 0.7);
+  color: black;
+  border-radius: 4px;
+}
+
+/* Content Styling */
+.content {
+  margin-left: 250px;
+  padding: 30px;
+  background-color: rgba(0, 0, 0, 0.5); /* overlay for readability */
+}
+
+section {
+  min-height: 100vh;
+  padding-top: 40px;
+}
+
+h1 {
+  border-bottom: 2px solid white;
+  padding-bottom: 5px;
+}
+
+/* Image Styling */
+img {
+  max-width: 100%;
+  border: 3px solid white;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+/* Smooth section appearance */
+section {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.7s ease;
+}
+section.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<!-- Sidebar -->
+<div class="sidebar">
+  <h2>A SECURE EMAIL SERVER  WITH CISCO ROUTER</h2>
+  <a href="#abstract">Abstract</a>
+  <a href="#introduction">Introduction</a>
+  <a href="#proposed">Proposed System</a>
+  <a href="#existing">Existing System</a>
+  <a href="#technology">Technology</a>
+  <a href="#screenshot">Screenshot</a>
+  <a href="#team">Team Mates</a>
+</div>
+
+<!-- Content -->
+<div class="content">
+  <section id="abstract">
+    <h1>Abstract</h1>
+    <p>This project focuses on designing and implementing a secure email server using a Cisco router to ensure confidentiality, integrity, and availability of email communication within an organization. The system utilizes advanced security configurations including Access Control Lists (ACLs), port security, and encryption to protect against email-based attacks such as phishing, spam, and data breaches. The implementation in Cisco Packet Tracer enables simulation and testing without the need for physical equipment.</p>
+  </section>
+
+  <section id="introduction">
+    <h1>Introduction</h1>
+    <p>Email is a critical communication tool in both personal and professional environments, but it is also one of the most common attack vectors for cyber threats. Without proper protection, email servers can be exploited to send malicious content, steal sensitive information, or gain unauthorized access to network resources. This project demonstrates how a Cisco router can be configured to secure an email server, ensuring that only authorized users have access while blocking malicious attempts.</p>
+  </section>
+
+  <section id="proposed">
+    <h1>Proposed System</h1>
+    <p>The proposed system uses a Cisco router to enforce strict security measures for an email server. Key features include:
+- Access Control Lists (ACLs) to allow only specific IP addresses to connect to the server.
+- Port security to limit which devices can access email services.
+- Secure communication using encryption protocols.
+- Spam and phishing filters to detect and block malicious emails.
+- Logging and monitoring to detect suspicious activity
+</p>
+  </section>
+
+  <section id="existing">
+    <h1>Existing System</h1>
+    <p>In most basic email server setups, security configurations are minimal. The server may be accessible from any device in the network or even the internet without authentication. This creates vulnerabilities such as:
+- Spam and phishing attacks.
+- Unauthorized access to email data.
+- Lack of encryption, making emails readable by attackers.
+- No filtering for suspicious traffic.
+</p>
+  </section>
+
+  <section id="technology">
+    <h1>Technology</h1>
+    <p>Cisco Packet Tracer: Network simulation environment for configuring routers, switches, PCs, and servers.
+
+DNS Server Configuration: To map hostnames to IP addresses for internal network use.
+
+Port Security: To limit access based on MAC addresses.
+
+Access Control Lists (ACLs): To allow or deny DNS requests or HTTP traffic to sensitive sites.
+
+VLAN Segmentation: To separate trusted and untrusted devices.
+
+HTTP Server (Optional): To host a sample protected website for testing DNS filtering.</p>
+  </section>
+
+  <section id="screenshot">
+    <h1>Screenshot</h1>
+    <img src="bg1.jpg" alt="Screenshot">
+  </section>
+
+  <section id="team">
+    <h1>Team Mates</h1>
+    <ul>
+      <li>Lanka Sridevi - y233258076 (TEAM LEADER)</li>
+  <li>Kunapareddy Venkata Varshitha - y233258077</li>
+  <li>Ratcha Venkat - y233258087</li>
+  <li>Parasa Sai Chandu - y233258086</li>
+  <li>Rayapureddy Aravind - y233258089</li>
+  <li>Ravulapati Venkat - y233258088</li>
+  <li>Golukonda Chintu Naga Seshu Venkata Rajesh - y233258068</li>
+    </ul>
+  </section>
+</div>
+
+<!-- Animation Script -->
+<script>
+const sections = document.querySelectorAll("section");
+
+function revealSections() {
+  const triggerBottom = window.innerHeight * 0.85;
+  sections.forEach(sec => {
+    const sectionTop = sec.getBoundingClientRect().top;
+    if(sectionTop < triggerBottom) {
+      sec.classList.add("visible");
+    }
+  });
+}
+
+window.addEventListener("scroll", revealSections);
+revealSections();
+</script>
+
+</body>
+</html>
